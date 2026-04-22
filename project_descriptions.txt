@@ -1,0 +1,20 @@
+SSearch - Project Descriptions
+
+--- SHORT DESCRIPTION (For GitHub "About" section & Twitter/X) ---
+SSearch is a lightning-fast, local search engine & security scanner for AI Agent Skills. Instantly discover, filter, and audit your local AI agent toolkits with a sleek UI, static code analysis, and multi-view layouts. Built for developers running local AI agents.
+
+--- LONG DESCRIPTION (For forums, Reddit, blogs, or detailed docs) ---
+Are you building or managing hundreds of local AI Agents and custom Skills? Keeping track of what each skill does, and more importantly, ensuring they are safe to run, can become a nightmare. 
+
+Enter SSearch — a powerful, offline-first search engine built specifically for AI Agent toolkits. 
+
+SSearch solves the "skill clutter" problem by giving you a high-performance index of all your markdown-based and JS/TS-based agent skills. But it doesn’t stop at search. SSearch features an intelligent Static Analysis Engine that automatically scans your skills for security risks—detecting dangerous shell commands, malicious external URLs, and providing token complexity estimations before you ever deploy them to your agent.
+
+Key Features:
+- ⚡ Lightning Fast Search: Powered by MiniSearch, instantly query titles, descriptions, and file contents across hundreds of skills.
+- 🛡️ Built-in Security Scanner: Offline static analysis flags unsafe system commands (`rm -rf`, `curl`, etc.) and assigns a risk score (Safe, Unknown, Critical).
+- 🎨 Multi-Modal UI: Browse your database through detailed List views, visual Grids, or high-density Compact modes.
+- 🌙 Developer-First: Full dark mode support, keyboard shortcuts, and deep CLI integration.
+- ⚙️ Background Mode: Run it quietly in the background or in an active terminal with single-command startup and teardown scripts.
+
+If you are an AI engineer, a prompt engineer, or just someone experimenting with local LLMs and Agent frameworks, SSearch is the ultimate missing piece in your local AI stack.

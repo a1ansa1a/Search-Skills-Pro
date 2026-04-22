@@ -1,0 +1,31 @@
+{
+  "name": "skillssearch",
+  "version": "1.0.0",
+  "description": "Local search engine for Antigravity skills and agents",
+  "main": "server/index.js",
+  "bin": {
+    "SSearch": "./bin/skills-search.js"
+  },
+  "scripts": {
+    "dev:server": "nodemon server/index.js",
+    "dev:client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js"
+  },
+  "keywords": ["skills", "search", "antigravity", "agents"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "chokidar": "^5.0.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "gray-matter": "^4.0.3",
+    "minisearch": "^7.2.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.14"
+  }
+}

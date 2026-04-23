@@ -43,17 +43,68 @@ SSearch isn't just a backend tool—it features a stunning, state-of-the-art dev
 
 We've designed SSearch to adapt to your workflow. Whether you need high information density or visual focus, the UI delivers.
 
-| **Grid View (Visual Layout)** | **Compact View (High Density)** |
-|:---:|:---:|
-| <img src="Screenshots/Screenshot%202026-04-23%20025509.png" width="400"/> | <img src="Screenshots/Screenshot%202026-04-23%20025515.png" width="400"/> |
-| *Visual cards emphasizing descriptions.* | *Minimalist rows for rapid scanning.* |
-
-| **Security Scanner Action** | **Advanced Filtering** |
-|:---:|:---:|
-| <img src="Screenshots/Screenshot%202026-04-23%20025546.png" width="400"/> | <img src="Screenshots/Screenshot%202026-04-23%20025558.png" width="400"/> |
-| *Scanning skills for dangerous operations.* | *Pill-based type and risk filtering.* |
-
-*(Additional UI views and component states can be found in `Screenshots/`)*
+<table align="center">
+  <tr>
+    <td align="center">
+      <b>Main Dashboard (List View)</b><br/>
+      <img src="Screenshots/screenshot-01.png" width="400"/><br/>
+      <i>Real-time skill search filtering with relevance sorting in Dark Mode.</i>
+    </td>
+    <td align="center">
+      <b>Main Dashboard (Light Mode)</b><br/>
+      <img src="Screenshots/Screenshot%202026-04-23%20025753.png" width="400"/><br/>
+      <i>Full support for crisp, readable light aesthetics across all views.</i>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Main Dashboard (Grid View)</b><br/>
+      <img src="Screenshots/Screenshot%202026-04-23%20025558.png" width="400"/><br/>
+      <i>Visual layout emphasizing skill descriptions and security badges.</i>
+    </td>
+    <td align="center">
+      <b>Main Dashboard (Compact View)</b><br/>
+      <img src="Screenshots/Screenshot%202026-04-23%20025618.png" width="400"/><br/>
+      <i>High-density list optimized for rapid scanning of hundreds of skills.</i>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Skill Details Modal</b><br/>
+      <img src="Screenshots/Screenshot%202026-04-23%20025509.png" width="400"/><br/>
+      <i>Displays raw Markdown and code content with full syntax highlighting.</i>
+    </td>
+    <td align="center">
+      <b>Search Keyword Highlighting</b><br/>
+      <img src="Screenshots/Screenshot%202026-04-23%20025724.png" width="400"/><br/>
+      <i>Real-time exact text highlighting across the high-density layout.</i>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Security Scan (Safe Skill)</b><br/>
+      <img src="Screenshots/Screenshot%202026-04-23%20025515.png" width="400"/><br/>
+      <i>Shows 0/100 risk score, token usage estimates, and trusted external links.</i>
+    </td>
+    <td align="center">
+      <b>Security Scan (Risky Skill)</b><br/>
+      <img src="Screenshots/Screenshot%202026-04-23%20025546.png" width="400"/><br/>
+      <i>Flags dangerous shell operations and system state modifications.</i>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Directory Settings</b><br/>
+      <img src="Screenshots/Screenshot%202026-04-23%20025650.png" width="400"/><br/>
+      <i>Manage multiple indexed skill directories and trigger auto-discovery.</i>
+    </td>
+    <td align="center">
+      <b>Add Skill Interface</b><br/>
+      <img src="Screenshots/Screenshot%202026-04-23%20025644.png" width="400"/><br/>
+      <i>Supports drag-and-drop file uploads or importing skills directly from URLs.</i>
+    </td>
+  </tr>
+</table>
 
 ---
 
